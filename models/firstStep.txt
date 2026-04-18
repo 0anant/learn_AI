@@ -1,0 +1,22 @@
+1. Create a new folder
+
+2. open it in vs code
+
+3. create a new env
+
+      python3 -m venv env
+
+4. activate it 
+
+    bin.source.activate.env
+ 
+5. create the requirements.txt file
+
+6. install packages from requirements.txt
+
+        pip install -r requirements
+
+7. verify langchain installation
+
+
+
